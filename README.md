@@ -40,4 +40,4 @@ You can download the weights (`model.pth` file) for our best ML models using the
 
 ## More Information
 
-To find out more about this project, please visit our website ([daisysensing.com](https://daisysensing.com)) or Instagram profile ([instagram.com/daisysensing](https://www.instagram.com/daisysensing)).
+To find out more about this project, please visit our Instagram profile ([instagram.com/daisysensing](https://www.instagram.com/daisysensing)).
